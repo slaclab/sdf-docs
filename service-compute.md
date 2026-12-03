@@ -97,7 +97,7 @@ programs, and experiments:
 | :--- | :--- |
 | USDF Rubin Science Platform (RSP) | https://usdf-rsp.slac.stanford.edu|
 | LCLS | https://pswww.slac.stanford.edu|
-| SuperCDMS | https://supercdms-dev.slac.stanford.edu|
+| SuperCDMS | https://scdms.slac.stanford.edu|
 | Cryo-EM E-Logbook | https://cryoem-logbook.slac.stanford.edu|
 
 
