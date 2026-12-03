@@ -8,23 +8,16 @@
 
 |When	|Duration | What	|
 | --- | --- | --- |
-| June 30th 2026 | 10:00-12:00 PDT (planned) | Disabling legacy Unix authentication for public-facing S3DF bastion services. Once complete, **SLAC Account with MFA will be required for s3dflogin.slac.stanford.edu, s3dfdtn.slac.stanford.edu and NoMachine s3dfnx.slac.stanford.edu.** 
-| October 15th 2026 | 10:00-16:00 PDT (planned) | Replace sdfk8s01 kubernetes cluster control-plane/master nodes. No outage expected** 
-
-If you are unsure of your SLAC Account status, use the following link to check:
-https://ad-account.slac.stanford.edu
-The app will give you the option of provisioning your SLAC Account OR report “You already have SSO (windows) account”.
-
-You can test our SSH MFA workflow via the s3dflogin-mfa.slac.stanford.edu pool. We also provide an MFA-enabled SSH key management service. Full details can be found on this page: https://s3df.slac.stanford.edu/#/sshmfa_user
-S3DF web services with central authentication already use MFA - this includes https://s3df.slac.stanford.edu/ondemand and https://coact.slac.stanford.edu .
-
-If you are unable to authenticate with MFA it’s possible your SLAC account may require reactivation or a password reset.
-Please send email to s3df-help@slac.stanford.edu for assistance. 
+| October 13th 2026 09:00-13:00 PDT | 4 hrs (planned) | The SCS-SSD team will be performing maintenance on the SDFHOME Weka cluster. The Weka software on the cluster will be upgraded to take advantage of new features and bug fixes. There may some some transient NFS slowness during the maintenance. Weka Posix clients should not be affected. |
+| October 14th 2026 09:00-13:00 PDT | 4hrs (planned) | The SCS-SSD team will be performing maintenance on the SDFK8S Weka cluster. The Weka software on the cluster will be upgraded to take advantage of new features and bug fixes. No user impact is expected. Weka Posix clients should not be affected. |
 
 ### Past
 
 |When	|Duration | What	|
 | --- | --- | --- |
+|Oct 15th 2026 | 4-6 hrs | sdfk8s01 Kubernetes control-planes/master nodes hardware replacement. No expected outage|
+|Oct 2nd 2026 | 12:15-Oct 3rd 2026 01:00 | SDFData was unavailable due to filesystem issues. Batch and interactive nodes were degraded or unavailable|
+|June 30th 2026 | 10:00-12:00 PDT (Rolling change)	| Disabling legacy Unix authentication for public-facing S3DF bastion services. Once complete, SLAC Account with MFA will be required for s3dflogin.slac.stanford.edu, s3dfdtn.slac.stanford.edu and NoMachine s3dfnx.slac.stanford.edu.|
 | June 13th 2026 08:40-10:00 PDT | 1hr 20mins  (unplanned) | Weka filesystem for k8s entered a degraded state and stopped serving I/Os. Support team succesfully recovered the cluster.
 | Jun 4 2026 | 45min (unplanned) | `/sdf/home`, `/sdf/group`, `/sdf/sw` outage during routine firmware upgrades for one model of server - An issue with the vendor's firmware upgrade tooling briefly stopped cooling fans in each server during each upgrade. A small percentage of servers overheated during this time, impacting `sdfhome` storage. |
 | April 21st 2026 10:00-11:00 PDT | 1 hr (planned) | DTN nodes s3dfdtn.slac.stanford.edu, sdfdtn[001-006] will be rebooted during the maintenance window to apply security updates. This may interrupt currently-running transfers. Reboots will be done in batches to minimize disruption.

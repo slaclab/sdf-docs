@@ -6,7 +6,7 @@ There are three primary ways to access S3DF resources:
 
 In order to access S3DF, you must first obtain a [SLAC Account](accounts.md). You will then need to [register your affiliation](coact.md#what-is-coact) with S3DF. Once approved, you will be able to use any of the methods below to use S3DF resources.
 
-?> S3DF is currently in the process of deprecating the usage of SLAC UNIX accounts. Please obtain a [SLAC Account](accounts.md) prior to accessing S3DF.
+?> You need both a SLAC Account and a UNIX account before you can access S3DF. See [Accounts](accounts.md) for how to request them.
 
 
 ## SSH
@@ -80,7 +80,7 @@ The S3DF NoMachine cluster can be accessed via:
 
   Enter your SLAC account credentials to access the S3DF NoMachine web client.
 
-  ?> The login method for S3DF NoMachine connections will be updated to use SLAC Account Single Sign-On (SSO) and Duo Multi-factor Authentication in the near future. For more information about SLAC SSO and MFA, see: [https://it.slac.stanford.edu/support/KB0010216](https://it.slac.stanford.edu/support/KB0010216)
+  ?> The login method for S3DF NoMachine connections has been updated to use SLAC Account Single Sign-On (SSO) and Duo Multi-factor Authentication. For more information about SLAC SSO and MFA, see: [https://it.slac.stanford.edu/support/KB0010216](https://it.slac.stanford.edu/support/KB0010216)
 
 ## OnDemand
 
@@ -89,4 +89,4 @@ Open Ondemand is a web-based portal for accessing S3DF resources. You may:
 2. Utilize GUI-based scientific applications such as Jupyter notebooks and CryoSPARC.
 3. Monitor and manage your batch jobs running in S3DF.
 
-Log in to S3DF Ondemand at [https://s3df.slac.stanford.edu/ondemand](https://s3df.slac.stanford.edu/ondemand). You can find more information about using OnDemand in the [OnDemand reference](interactive-compute.md#ondemand).
+Log in to S3DF Ondemand at [https://s3df.slac.stanford.edu/ondemand](https://s3df.slac.stanford.edu/ondemand). You can find more information about using OnDemand in the [OnDemand reference](interactive-compute.md#using-a-browser-and-ondemand).
